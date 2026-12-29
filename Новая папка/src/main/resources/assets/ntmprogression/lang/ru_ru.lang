@@ -1,0 +1,21 @@
+item.ntmprogression.progression_codex.name=Кодекс ядерной прогрессии
+item.ntmprogression.progression_codex.tooltip=ПКМ, чтобы открыть дерево квестов и навыков NTM
+key.ntmprogression.open_gui=Открыть дерево прогрессии
+key.categories.ntmprogression=NTM Progression
+
+ntmprog.gui.title=NTM Прогрессия
+ntmprog.gui.tab.quests=Квесты
+ntmprog.gui.tab.skills=Навыки
+ntmprog.gui.claim=Забрать награду
+ntmprog.gui.unlock=Открыть навык
+ntmprog.gui.claimed=Получено
+ntmprog.gui.unlocked=Открыто
+ntmprog.gui.locked=Заблокировано
+ntmprog.gui.sp=Очки навыков: %d
+ntmprog.gui.progress=Прогресс: %d / %d
+
+ntmprog.msg.quest_completed=§6[NTM Progression] §aКвест готов к сдаче: §e%s
+ntmprog.msg.quest_claimed=§6[NTM Progression] §aПолучена награда за §e%s §a(+%d SP)
+ntmprog.msg.skill_unlocked=§6[NTM Progression] §bОткрыт навык: §e%s
+ntmprog.msg.not_enough_sp=§cНедостаточно очков навыков (SP)!
+ntmprog.msg.prereq_missing=§cСначала откройте предыдущие узлы.

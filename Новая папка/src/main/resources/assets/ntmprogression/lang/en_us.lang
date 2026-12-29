@@ -1,0 +1,21 @@
+item.ntmprogression.progression_codex.name=Nuclear Progression Codex
+item.ntmprogression.progression_codex.tooltip=Right-click to open the NTM Quest & Skill Tree
+key.ntmprogression.open_gui=Open Progression Tree
+key.categories.ntmprogression=NTM Progression
+
+ntmprog.gui.title=NTM Progression
+ntmprog.gui.tab.quests=Quest Tree
+ntmprog.gui.tab.skills=Skill Tree
+ntmprog.gui.claim=Claim Reward
+ntmprog.gui.unlock=Unlock Skill
+ntmprog.gui.claimed=Claimed
+ntmprog.gui.unlocked=Unlocked
+ntmprog.gui.locked=Locked
+ntmprog.gui.sp=Skill Points: %d
+ntmprog.gui.progress=Progress: %d / %d
+
+ntmprog.msg.quest_completed=§6[NTM Progression] §aQuest ready to claim: §e%s
+ntmprog.msg.quest_claimed=§6[NTM Progression] §aClaimed §e%s §a(+%d SP)
+ntmprog.msg.skill_unlocked=§6[NTM Progression] §bSkill unlocked: §e%s
+ntmprog.msg.not_enough_sp=§cNot enough Skill Points!
+ntmprog.msg.prereq_missing=§cComplete prerequisite nodes first.

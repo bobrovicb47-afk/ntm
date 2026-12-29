@@ -1,0 +1,372 @@
+[
+  {
+    "id": "start_survey",
+    "title": "Field Survey",
+    "branch": "foundations",
+    "description": "Gather iron ingots and redstone to begin your nuclear engineering journey.",
+    "x": -220,
+    "y": 0,
+    "prerequisites": [],
+    "icon": "minecraft:iron_pickaxe",
+    "tasks": [
+      {
+        "type": "ITEM_HAVE",
+        "target": "ore:ingotIron",
+        "amount": 8,
+        "consume": false,
+        "label": "Hold 8 Iron Ingots"
+      },
+      {
+        "type": "ITEM_HAVE",
+        "target": "minecraft:redstone",
+        "amount": 8,
+        "consume": false,
+        "label": "Hold 8 Redstone Dust"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 2,
+      "xpLevels": 2,
+      "items": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "minecraft:coal",
+          "count": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "early_metallurgy",
+    "title": "Industrial Metallurgy",
+    "branch": "metallurgy",
+    "description": "Smelt or collect steel, copper, or titanium ingots for early NTM machines.",
+    "x": -90,
+    "y": -90,
+    "prerequisites": [
+      "start_survey"
+    ],
+    "icon": "minecraft:furnace",
+    "tasks": [
+      {
+        "type": "ITEM_HAVE",
+        "target": "ore:ingotSteel",
+        "amount": 4,
+        "consume": false,
+        "label": "Hold 4 Steel Ingots (OreDict: ingotSteel)"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 2,
+      "xpLevels": 3,
+      "items": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 8
+        },
+        {
+          "item": "minecraft:coal_block",
+          "count": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "copper_wiring",
+    "title": "Power & Wiring",
+    "branch": "power",
+    "description": "Collect copper or redstone components to establish your first power grid.",
+    "x": -90,
+    "y": 0,
+    "prerequisites": [
+      "start_survey"
+    ],
+    "icon": "minecraft:redstone_block",
+    "tasks": [
+      {
+        "type": "ITEM_HAVE",
+        "target": "ore:ingotCopper",
+        "amount": 8,
+        "consume": false,
+        "label": "Hold 8 Copper Ingots (OreDict: ingotCopper)"
+      },
+      {
+        "type": "ITEM_HAVE",
+        "target": "minecraft:redstone",
+        "amount": 16,
+        "consume": false,
+        "label": "Hold 16 Redstone Dust"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 2,
+      "xpLevels": 3,
+      "items": [
+        {
+          "item": "minecraft:redstone_block",
+          "count": 2
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "lead_shielding",
+    "title": "Radiation Shielding",
+    "branch": "chemistry",
+    "description": "Acquire lead ingots to prepare for handling radioactive materials safely.",
+    "x": -90,
+    "y": 90,
+    "prerequisites": [
+      "start_survey"
+    ],
+    "icon": "minecraft:shield",
+    "tasks": [
+      {
+        "type": "ITEM_HAVE",
+        "target": "ore:ingotLead",
+        "amount": 8,
+        "consume": false,
+        "label": "Hold 8 Lead Ingots (OreDict: ingotLead)"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 2,
+      "xpLevels": 3,
+      "items": [
+        {
+          "item": "minecraft:golden_apple",
+          "count": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "titanium_age",
+    "title": "Titanium Frame",
+    "branch": "metallurgy",
+    "description": "Advance into heavy machinery by sourcing Titanium.",
+    "x": 50,
+    "y": -90,
+    "prerequisites": [
+      "early_metallurgy"
+    ],
+    "icon": "minecraft:anvil",
+    "tasks": [
+      {
+        "type": "ITEM_HAVE",
+        "target": "ore:ingotTitanium",
+        "amount": 8,
+        "consume": false,
+        "label": "Hold 8 Titanium Ingots (OreDict: ingotTitanium)"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 3,
+      "xpLevels": 5,
+      "items": [
+        {
+          "item": "minecraft:diamond",
+          "count": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ore_prospecting",
+    "title": "Deep Prospecting",
+    "branch": "foundations",
+    "description": "Mine 24 stone/ore blocks underground to expand your resource base.",
+    "x": 50,
+    "y": 0,
+    "prerequisites": [
+      "copper_wiring"
+    ],
+    "icon": "minecraft:diamond_pickaxe",
+    "tasks": [
+      {
+        "type": "BLOCK_MINE",
+        "target": "minecraft:iron_ore",
+        "amount": 8,
+        "consume": false,
+        "label": "Mine 8 Iron Ore"
+      },
+      {
+        "type": "EXPERIENCE_LEVEL",
+        "target": "level",
+        "amount": 10,
+        "consume": false,
+        "label": "Reach XP Level 10"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 3,
+      "xpLevels": 4,
+      "items": [
+        {
+          "item": "minecraft:iron_block",
+          "count": 2
+        },
+        {
+          "item": "minecraft:emerald",
+          "count": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "hazmat_readiness",
+    "title": "Field Readiness",
+    "branch": "chemistry",
+    "description": "Eliminate hostile threats guarding your industrial complex.",
+    "x": 50,
+    "y": 90,
+    "prerequisites": [
+      "lead_shielding"
+    ],
+    "icon": "minecraft:iron_chestplate",
+    "tasks": [
+      {
+        "type": "ENTITY_KILL",
+        "target": "minecraft:creeper",
+        "amount": 3,
+        "consume": false,
+        "label": "Defeat 3 Creepers"
+      },
+      {
+        "type": "ENTITY_KILL",
+        "target": "minecraft:skeleton",
+        "amount": 5,
+        "consume": false,
+        "label": "Defeat 5 Skeletons"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 3,
+      "xpLevels": 4,
+      "items": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "uranium_enrichment",
+    "title": "Fissile Fuel",
+    "branch": "nuclear",
+    "description": "Obtain Uranium ingots to enter the Nuclear Era.",
+    "x": 190,
+    "y": -45,
+    "prerequisites": [
+      "titanium_age",
+      "ore_prospecting"
+    ],
+    "icon": "minecraft:emerald",
+    "tasks": [
+      {
+        "type": "ITEM_HAVE",
+        "target": "ore:ingotUranium",
+        "amount": 4,
+        "consume": false,
+        "label": "Hold 4 Uranium Ingots (OreDict: ingotUranium)"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 4,
+      "xpLevels": 8,
+      "items": [
+        {
+          "item": "minecraft:diamond_block",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "nether_expedition",
+    "title": "High-Energy Exploration",
+    "branch": "nuclear",
+    "description": "Enter the Nether to source high-temperature materials.",
+    "x": 190,
+    "y": 45,
+    "prerequisites": [
+      "ore_prospecting",
+      "hazmat_readiness"
+    ],
+    "icon": "minecraft:obsidian",
+    "tasks": [
+      {
+        "type": "DIMENSION_VISIT",
+        "target": "-1",
+        "amount": 1,
+        "consume": false,
+        "label": "Visit the Nether (Dim -1)"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 4,
+      "xpLevels": 6,
+      "items": [
+        {
+          "item": "minecraft:blaze_rod",
+          "count": 4
+        },
+        {
+          "item": "minecraft:quartz",
+          "count": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "endgame_mastery",
+    "title": "Nuclear Mastery",
+    "branch": "endgame",
+    "description": "Reach level 30 and prepare for late-game reactors, satellites, or singularities.",
+    "x": 330,
+    "y": 0,
+    "prerequisites": [
+      "uranium_enrichment",
+      "nether_expedition"
+    ],
+    "icon": "minecraft:nether_star",
+    "tasks": [
+      {
+        "type": "EXPERIENCE_LEVEL",
+        "target": "level",
+        "amount": 30,
+        "consume": false,
+        "label": "Reach XP Level 30"
+      },
+      {
+        "type": "ITEM_HAVE",
+        "target": "minecraft:diamond",
+        "amount": 8,
+        "consume": false,
+        "label": "Hold 8 Diamonds"
+      }
+    ],
+    "rewards": {
+      "skillPoints": 6,
+      "xpLevels": 15,
+      "items": [
+        {
+          "item": "minecraft:nether_star",
+          "count": 1
+        },
+        {
+          "item": "minecraft:golden_apple",
+          "count": 4
+        }
+      ]
+    }
+  }
+]

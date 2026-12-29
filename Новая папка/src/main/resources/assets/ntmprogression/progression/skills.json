@@ -1,0 +1,104 @@
+[
+  {
+    "id": "perk_hardened_body",
+    "title": "Rad-Hardened Vitality",
+    "branch": "survival",
+    "description": "Permanently grants +4 Max Health (2 hearts).",
+    "x": -150,
+    "y": -60,
+    "cost": 2,
+    "prerequisites": [],
+    "icon": "minecraft:golden_apple",
+    "effectType": "MAX_HEALTH",
+    "effectValue": 4.0
+  },
+  {
+    "id": "perk_swift_tech",
+    "title": "Swift Technician",
+    "branch": "mobility",
+    "description": "Increases movement speed by 10%.",
+    "x": -150,
+    "y": 60,
+    "cost": 2,
+    "prerequisites": [],
+    "icon": "minecraft:sugar",
+    "effectType": "MOVE_SPEED",
+    "effectValue": 0.1
+  },
+  {
+    "id": "perk_industrial_miner",
+    "title": "Industrial Engineer",
+    "branch": "industry",
+    "description": "Grants Haste I while mining and working in your base.",
+    "x": 0,
+    "y": -60,
+    "cost": 3,
+    "prerequisites": [
+      "perk_hardened_body"
+    ],
+    "icon": "minecraft:iron_pickaxe",
+    "effectType": "HASTE_AURA",
+    "effectValue": 1.0
+  },
+  {
+    "id": "perk_combat_training",
+    "title": "Security Clearance",
+    "branch": "combat",
+    "description": "Grants +2.0 base attack damage.",
+    "x": 0,
+    "y": 60,
+    "cost": 3,
+    "prerequisites": [
+      "perk_swift_tech"
+    ],
+    "icon": "minecraft:iron_sword",
+    "effectType": "ATTACK_DAMAGE",
+    "effectValue": 2.0
+  },
+  {
+    "id": "perk_field_regen",
+    "title": "Bio-Shielding",
+    "branch": "survival",
+    "description": "Slowly regenerates health when hunger is nearly full.",
+    "x": 150,
+    "y": -60,
+    "cost": 4,
+    "prerequisites": [
+      "perk_industrial_miner"
+    ],
+    "icon": "minecraft:potion",
+    "effectType": "REGEN_AURA",
+    "effectValue": 1.0
+  },
+  {
+    "id": "perk_scavenger",
+    "title": "Salvage Specialist",
+    "branch": "industry",
+    "description": "Bonus XP orbs whenever you break ore blocks.",
+    "x": 150,
+    "y": 60,
+    "cost": 4,
+    "prerequisites": [
+      "perk_combat_training"
+    ],
+    "icon": "minecraft:experience_bottle",
+    "effectType": "ORE_BONUS_XP",
+    "effectValue": 3.0
+  },
+  {
+    "id": "perk_apex_engineer",
+    "title": "Apex Nuclear Engineer",
+    "branch": "endgame",
+    "description": "Grants +6 Max Health and Fire Resistance aura.",
+    "x": 290,
+    "y": 0,
+    "cost": 6,
+    "prerequisites": [
+      "perk_field_regen",
+      "perk_scavenger"
+    ],
+    "icon": "minecraft:nether_star",
+    "effectType": "APEX_AURA",
+    "effectValue": 6.0
+  }
+]

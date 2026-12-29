@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "ntmprogression",
+    "name": "NTM Progression",
+    "description": "Step-by-step quest and skill tree progression addon inspired by Hbm's Nuclear Tech Mod - Extended Edition.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "Custom Forge Addon"
+    ],
+    "credits": "Inspired by Hbm's Nuclear Tech Mod - Extended Edition (hbm).",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
